@@ -3,7 +3,7 @@
 # 🍰 لوحة مبيعات الكيك الاحترافية
 ### Cake Sales Analytics Dashboard
 
-![لوحة مبيعات الكيك](1000296709.png)
+![لوحة مبيعات الكيك](copilot_image_1798035051262.png)
 
 `Microsoft Excel` · `Data Analysis` · `2024`
 
