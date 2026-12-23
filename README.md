@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🍰 لوحة مبيعات الكيك الاحترافية
+# 🍰 لوحة مبيعات الكيك
 ### Cake Sales Analytics Dashboard
 
 ![لوحة مبيعات الكيك](copilot_image_1798035268675.png)
