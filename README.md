@@ -11,14 +11,6 @@
 
 ---
 
-## ⚠️ تنويه مهم | Disclaimer
-
-> **جميع البيانات والأسماء والأرقام والمعلومات الواردة في هذا المشروع وملفاته وصوره افتراضية ووهمية، وقد أُعدّت لأغراض تعليمية وتدريبية وعرض مهارات تحليل البيانات فقط. لا تمثل هذه البيانات عملاء حقيقيين أو معاملات تجارية فعلية أو نتائج مالية لأي منشأة، ولا ينبغي الاعتماد عليها لاتخاذ قرارات تجارية أو مالية.**
->
-> **All names, figures, records, and information in this project and its files and images are fictional and synthetic. They are provided solely for educational, demonstration, and data-analysis portfolio purposes and do not represent real customers, transactions, or business performance.**
-
----
-
 ## 🖼️ معاينة لوحة المعلومات | Dashboard Preview
 
 ![Cake Sales Dashboard](1000296709.png)
@@ -55,8 +47,6 @@
 | 🛒 عدد الطلبات | **200** |
 | 👥 عدد العملاء | **10** |
 | 🎂 أنواع الكيك | **3** |
-
-*جميع المؤشرات أعلاه افتراضية وليست نتائج مالية حقيقية.*
 
 ---
 
@@ -109,3 +99,11 @@
 *Data Analysis • Excel Dashboard • Business Reporting*
 
 </div>
+
+---
+
+## ⚠️ تنويه مهم | Disclaimer
+
+> **جميع البيانات والأسماء والأرقام والمعلومات الواردة في هذا المشروع وملفاته وصوره افتراضية ووهمية، وقد أُعدّت لأغراض تعليمية وتدريبية وعرض مهارات تحليل البيانات فقط. لا تمثل هذه البيانات عملاء حقيقيين أو معاملات تجارية فعلية أو نتائج مالية لأي منشأة، ولا ينبغي الاعتماد عليها لاتخاذ قرارات تجارية أو مالية.**
+>
+> **All names, figures, records, and information in this project and its files and images are fictional and synthetic. They are provided solely for educational, demonstration, and data-analysis portfolio purposes and do not represent real customers, transactions, or business performance.**
