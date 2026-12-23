@@ -3,7 +3,7 @@
 # 🍰 لوحة مبيعات الكيك الاحترافية
 ### Cake Sales Analytics Dashboard
 
-![Excel](https://<scrubbed-url-domain>/badge/Microsoft-Excel-217346?logo=microsoftexcel&logoColor=white) ![Data Analysis](https://<scrubbed-url-domain>/badge/Focus-Data%20Analysis-1764A3) ![Year](https://<scrubbed-url-domain>/badge/Data-2024-34495E)
+`Microsoft Excel` · `Data Analysis` · `2024`
 
 **لوحة معلومات تفاعلية لتحليل المبيعات والأرباح ومتابعة أداء المنتجات باستخدام Microsoft Excel.**
 
@@ -53,12 +53,12 @@
 
 ## 🛠️ التقنيات المستخدمة | Technologies
 
-![Excel](https://<scrubbed-url-domain>/badge/Excel-Dashboard-217346) ![PivotTables](https://<scrubbed-url-domain>/badge/Excel-PivotTables-4472C4) ![PivotCharts](https://<scrubbed-url-domain>/badge/Excel-PivotCharts-4472C4) ![Slicers](https://<scrubbed-url-domain>/badge/Excel-Slicers-4472C4)
+`Microsoft Excel` · `PivotTables` · `PivotCharts` · `Slicers` · `Excel Formulas`
 
-- Microsoft Excel
-- PivotTables & PivotCharts
-- Slicers
-- Excel Formulas
+- **Microsoft Excel:** تصميم المصنف ولوحة المعلومات.
+- **PivotTables & PivotCharts:** تلخيص البيانات وعرضها بصريًا.
+- **Slicers:** التصفية التفاعلية.
+- **Excel Formulas:** حساب المؤشرات.
 
 ---
 
