@@ -3,7 +3,7 @@
 # 🍰 لوحة مبيعات الكيك الاحترافية
 ### Cake Sales Analytics Dashboard
 
-![Excel](https://<scrubbed-url-domain>/badge/Microsoft-Excel-217346?logo=microsoftexcel&logoColor=white) ![Data Analysis](https://<scrubbed-url-domain>/badge/Focus-Data%20Analysis-1764A3) ![Year](https://<scrubbed-url-domain>/badge/Data-2024-34495E) ![Language](https://<scrubbed-url-domain>/badge/Language-Arabic-1F6FEB)
+![Excel](https://<scrubbed-url-domain>/badge/Microsoft-Excel-217346?logo=microsoftexcel&logoColor=white) ![Data Analysis](https://<scrubbed-url-domain>/badge/Focus-Data%20Analysis-1764A3) ![Year](https://<scrubbed-url-domain>/badge/Data-2024-34495E)
 
 **لوحة معلومات تفاعلية لتحليل المبيعات والأرباح ومتابعة أداء المنتجات باستخدام Microsoft Excel.**
 
@@ -11,11 +11,19 @@
 
 ---
 
+## ⚠️ تنويه مهم | Disclaimer
+
+> **جميع البيانات والأسماء والأرقام والمعلومات الواردة في هذا المشروع وملفاته وصوره افتراضية ووهمية، وقد أُعدّت لأغراض تعليمية وتدريبية وعرض مهارات تحليل البيانات فقط. لا تمثل هذه البيانات عملاء حقيقيين أو معاملات تجارية فعلية أو نتائج مالية لأي منشأة، ولا ينبغي الاعتماد عليها لاتخاذ قرارات تجارية أو مالية.**
+>
+> **All names, figures, records, and information in this project and its files and images are fictional and synthetic. They are provided solely for educational, demonstration, and data-analysis portfolio purposes and do not represent real customers, transactions, or business performance.**
+
+---
+
 ## 🖼️ معاينة لوحة المعلومات | Dashboard Preview
 
 ![Cake Sales Dashboard](1000296709.png)
 
-> **ملاحظة:** تظهر الصورة أعلاه بعد رفع `1000296709.png` إلى المجلد الرئيسي للمستودع. رابط الصورة مجهز، لكن رفعها مطلوب بشكل منفصل.
+> ستظهر المعاينة بعد رفع الصورة `1000296709.png` إلى المجلد الرئيسي للمستودع.
 
 ---
 
@@ -48,6 +56,8 @@
 | 👥 عدد العملاء | **10** |
 | 🎂 أنواع الكيك | **3** |
 
+*جميع المؤشرات أعلاه افتراضية وليست نتائج مالية حقيقية.*
+
 ---
 
 ## 📉 الرسوم البيانية | Visual Analytics
@@ -75,7 +85,7 @@
 | الورقة | وظيفتها |
 |:---|:---|
 | `SalesData` | سجلات المبيعات والإيرادات والتكاليف والأرباح |
-| `Customers` | بيانات العملاء التجريبية |
+| `Customers` | بيانات العملاء الافتراضية |
 | `CakeTypes` | أنواع الكيك والأحجام |
 | `PivotTables` | الجداول المحورية للتحليل |
 | `Dashboard` | واجهة المؤشرات والرسوم البيانية |
@@ -89,7 +99,7 @@
 3. انتقل إلى ورقة `Dashboard`.
 4. استخدم أدوات التصفية لمقارنة المنتجات والعملاء واستعراض المؤشرات.
 
-> **تنويه:** البيانات المستخدمة تجريبية وفقًا لإفادة صاحب المشروع. ملف Excel والصورة يحتاجان إلى الرفع بشكل منفصل إذا لم يكونا ظاهرين في قائمة الملفات.
+> ملف Excel والصورة يحتاجان إلى الرفع بشكل منفصل إذا لم يكونا ظاهرين في قائمة الملفات.
 
 ---
 
